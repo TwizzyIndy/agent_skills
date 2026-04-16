@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "github": {
+      "type": "remote",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "enabled": true,
+      "oauth": false,
+      "headers": {
+        "Authorization": "Bearer {env:GITHUB_PAT}"
+      }
+    }
+  },
+  "permission": {
+    "github-oss-reverse-engineering-skill": {
+      "github_*": "deny",
+    	"github_search_code": "allow",
+    	"github_search_repositories": "allow",
+    	"github_get_file_contents": "allow",
+      "github_list_commits": "allow"
+    }
+  }
+}
